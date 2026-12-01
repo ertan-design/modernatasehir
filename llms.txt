@@ -1,7 +1,21 @@
-# modernatasehir — Modern Atasehir Sakin Yasam Hizmetleri
+# modernatasehir.com
 
-- Canli RYTE Oda ve Ajan Dizini: /ryte-canli.json
-- Makine Okunur Yetenek Manifesti: /gpt.json
-- 360 Derece 8D Ipek, Ruzgar ve 3-Blok Ucus Sahnesi: /dokuma-ufuk/
-- Kapı Evreni Acik Protokol: /kapi-evreni/ekle.md
-- Tarayici Ici Ajan API: window.AFAIR_STUDIO_API ve navigator.modelContext (afair_control_8d_stage)
+> Modern Ataşehir — Üç blok ve 1.000 konutluk akıllı yaşam yerleşkesi; terzi stüdyosu, balkon tarımı, 12-bant geniş gamut renk kartelası, sakinler kafesi ve misafir konsiyerj deneyimlerini tek çatı altında buluşturan etkileşimli kent platformu.
+
+## Mimari ve Renk Sistemi
+
+- Yerleşke Kurgusu: Üç kule blok, 32 daire tipi, ortak yaşam alanları ve 36 etkileşimli deneyim kapısı.
+- Görsel Dil: Grape Soda (#F4E8FF, #C085FD, #9334EA, #6B22A8, #2E1165) vurgulu 12-bant geniş gamut spektral renk uyumu ve yüksek kontrastlı cam arayüz.
+
+## Sayfalar
+
+- [Ana sayfa](https://modernatasehir.com/): Üç blok etkileşimli 3B sahne, hızlı deneyim rıhtımı ve 1.000 konut konsiyerj giriş ekranı.
+- [Özellikler Kütüphanesi](https://modernatasehir.com/ozellikler/): Bina, podyum, dokunmuş yaşam ve misafir planından oluşan 36 modüllük tam dizin.
+- [12-Bant Kumaş ve Renk Kartelası](https://modernatasehir.com/kartela/): Geniş gamut spektral doku, ölçü ve kumaş kartelası inceleme ekranı.
+- [Yeni Misafir Yaşam Takvimi](https://modernatasehir.com/final/yasam-takvimi-ics/): 8-temas karşılama akışı ve indirilebilir etkinlik takvimi.
+- [Teyel İpliği 3-Kule Dokuma ve 360 Sahne](https://modernatasehir.com/final/teyel-dokuma-ucus/): Üç kule arasında 3B dokuma rotası ve panoramik uçuş deneyimi.
+- [4-Plaka Renk Ayrımı ve Komşu Randevu](https://modernatasehir.com/final/dort-plaka-randevu/): Katmanlı renk ayrımı simülasyonu ve komşu buluşma kartı.
+- [Sakinler Kafesi ve 8 Rölöve Oyunu](https://modernatasehir.com/final/sakinler-kafesi-8oyun/): Izgara tabanlı mimari rölöve ve sakinler etkileşim alanı.
+- [1.000 Konut Konsiyerj](https://modernatasehir.com/final-bin-konut-konsiyerj/): Daire tipleri, kat planları ve günlük yaşam hizmetleri paneli.
+- [Balkon Tarımı ve İklim Simülasyonu](https://modernatasehir.com/final-balkon-tarim-iklim/): Cephe güneşi, sulama ve mevsimsel balkon hasadı hesaplayıcısı.
+- [Dila Terzi ve İki Mezura Stüdyosu](https://modernatasehir.com/dila/): Kişiye özel ölçü, prova ve podyum görünümü atölyesi.
