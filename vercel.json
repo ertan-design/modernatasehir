@@ -40,6 +40,17 @@
   ],
   "redirects": [
     {
+      "source": "/",
+      "missing": [
+        {
+          "type": "query",
+          "key": "eski"
+        }
+      ],
+      "destination": "/maket/",
+      "permanent": false
+    },
+    {
       "destination": "/",
       "source": "/modern-atasehir-pilot.html",
       "permanent": false
