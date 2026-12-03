@@ -9,7 +9,7 @@ const sakinHareket = matchMedia('(prefers-reduced-motion: reduce)');
 
 function kesitiCevir(acik) {
   sahne.dataset.kesit = acik ? 'acik' : 'kapali';
-  anahtar.setAttribute('aria-pressed', acik ? 'true' : 'false');
+  anahtar.ariaPressed = acik ? 'true' : 'false';
   anahtar.querySelector('.anahtar-yazi').textContent = acik ? 'Sıradaki perde: katlar yuvada' : 'Sıradaki perde: katlar dışarıda';
 }
 
