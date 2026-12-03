@@ -10,7 +10,7 @@ const sakinHareket = matchMedia('(prefers-reduced-motion: reduce)');
 function kesitiCevir(acik) {
   sahne.dataset.kesit = acik ? 'acik' : 'kapali';
   anahtar.setAttribute('aria-pressed', acik ? 'true' : 'false');
-  anahtar.querySelector('.anahtar-yazi').textContent = acik ? 'Katları geri it' : 'Katları dışarı çek';
+  anahtar.querySelector('.anahtar-yazi').textContent = acik ? 'Sıradaki perde: katlar yuvada' : 'Sıradaki perde: katlar dışarıda';
 }
 
 if (sahne && anahtar) {
@@ -45,12 +45,12 @@ function tablayiEg() {
 }
 
 if (mat && egimKatmani && tabla) {
-  mat.addEventListener('pointermove', (olay) => {
-    if (sakinHareket.matches || olay.pointerType === 'touch') return;
+  mat.addEventListener('pointermove', (iz) => {
+    if (sakinHareket.matches || iz.pointerType === 'touch') return;
     const kutu = mat.getBoundingClientRect();
     imlecIzi = {
-      donus: ((olay.clientX - kutu.left) / kutu.width - 0.5) * 16,
-      yatis: ((olay.clientY - kutu.top) / kutu.height - 0.5) * -9,
+      donus: ((iz.clientX - kutu.left) / kutu.width - 0.5) * 16,
+      yatis: ((iz.clientY - kutu.top) / kutu.height - 0.5) * -9,
     };
     if (!kareSirasi) kareSirasi = requestAnimationFrame(tablayiEg);
   });
