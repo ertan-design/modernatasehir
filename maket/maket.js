@@ -33,24 +33,18 @@
     }
   }
 
-  // tabla egimi: imlec izi ayri bir kural tablosuna yazilir, ogelere stil yazilmaz
-  var egimYazisi = null, donusYazisi = null;
-  try {
-    var egimTablosu = new CSSStyleSheet();
-    egimTablosu.replaceSync(".maket-egim{}.tabla{}");
-    document.adoptedStyleSheets = document.adoptedStyleSheets.concat(egimTablosu);
-    egimYazisi = egimTablosu.cssRules[0].style;
-    donusYazisi = egimTablosu.cssRules[1].style;
-  } catch(e){ egimYazisi = null; }
+  // tabla egimi: imlec izi iki ogenin --yatis/--donus degiskenine yazilir
+  var egimOgesi = sahne && sahne.querySelector(".maket-egim");
+  var tablaOgesi = sahne && sahne.querySelector(".tabla");
 
   var imlecIzi = null, kareSirasi = 0;
   function tablayiEg(){
     kareSirasi = 0;
     if (!imlecIzi) return;
-    egimYazisi.setProperty("--yatis", imlecIzi.yatis.toFixed(2) + "deg");
-    donusYazisi.setProperty("--donus", imlecIzi.donus.toFixed(2) + "deg");
+    egimOgesi.style.setProperty("--yatis", imlecIzi.yatis.toFixed(2) + "deg");
+    tablaOgesi.style.setProperty("--donus", imlecIzi.donus.toFixed(2) + "deg");
   }
-  if (mat && egimYazisi) {
+  if (mat && egimOgesi && tablaOgesi) {
     mat.addEventListener("pointermove", function(iz){
       if (sakinHareket.matches || iz.pointerType === "touch") return;
       var kutu = mat.getBoundingClientRect();
